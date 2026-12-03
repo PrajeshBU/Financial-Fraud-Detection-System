@@ -178,8 +178,6 @@ evaluation methods, and application screenshots.
 - Institution: Vellore Institute of Technology, Vellore
 - Program: Integrated M.Tech CSE (Data Science)
 - Course: Intelligent Database Systems (MDI3004)
-- Academic Year: 2024-2025
-- Project Type: Academic Group Project
 - Domain: Machine Learning, Data Science and Database Systems
 
 ---
